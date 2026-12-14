@@ -6,3 +6,7 @@
 	path = rapidjson
 	url = ../../Tencent/rapidjson
 	branch = master
+[submodule "nanosvg"]
+	path = nanosvg
+	url = ../nanosvg
+	branch = main
